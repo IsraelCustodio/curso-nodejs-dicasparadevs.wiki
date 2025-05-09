@@ -1,3 +1,3 @@
 # Página secundária
 
-# Welcome to the curso-nodejs-dicasparadevs wiki!
+## Welcome to the curso-nodejs-dicasparadevs wiki!
